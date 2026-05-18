@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV Banner drawable: 320 x 180 dp gradient banner -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#0096e6"
+        android:endColor="#182028"
+        android:angle="135"
+        android:type="linear" />
+</shape>

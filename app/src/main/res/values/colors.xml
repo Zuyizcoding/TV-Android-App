@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Leanback fast lane (header sidebar) background -->
+    <color name="fastlane_background">#0096e6</color>
+
+    <!-- Search button color -->
+    <color name="search_opaque">#ffaa3f</color>
+
+    <!-- Detail screen background accent -->
+    <color name="detail_background">#182028</color>
+
+    <!-- Card info area background -->
+    <color name="lb_basic_card_info_bg_color">#1a1a2e</color>
+
+    <!-- General backgrounds -->
+    <color name="dark_background">#0d1117</color>
+    <color name="card_selected">#0096e6</color>
+</resources>

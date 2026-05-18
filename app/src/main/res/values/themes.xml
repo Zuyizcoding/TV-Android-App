@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for the TV app using Leanback theme -->
+    <style name="Theme.TVAndroidApp" parent="Theme.Leanback">
+        <item name="colorPrimary">@color/fastlane_background</item>
+        <item name="colorPrimaryDark">@color/detail_background</item>
+        <item name="colorAccent">@color/search_opaque</item>
+    </style>
+</resources>

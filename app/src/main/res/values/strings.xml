@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Movie Browser</string>
+    <string name="browse_title">🎬 Movie Browser</string>
+    <string name="popular_movies">Popular Movies</string>
+    <string name="top_rated">Top Rated</string>
+    <string name="action_watch">▶  Watch Now</string>
+    <string name="action_wishlist">＋  Wishlist</string>
+    <string name="details_view_error">Error loading movie details</string>
+</resources>
